@@ -4,11 +4,11 @@
 * Work on the UI: [🟡]
 * Make the table for principal features/each game: [✅]
 * Work on the basic stuff: [✅]
-* Beta test: [❌]
-* Support for all exploits: [❌]
+* Beta test: [✅]
+* Support for all exploits: [✅]
 * Work on the host: [❌]
 * Work on the dashboard: [❌]
-* Public beta: [❌]
+* Public beta: [✅]
 * Release: [❌]
 
 # FAQ
